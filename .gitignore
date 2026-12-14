@@ -1,0 +1,5 @@
+sqlite-amalgamation.zip
+sqlite/
+*.bak-*
+__pycache__/
+*.exe
